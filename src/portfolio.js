@@ -317,10 +317,6 @@ const bigProjects = {
       ],
       footerLink: [
         {
-          name: "App Store",
-          url: "https://apps.apple.com/app/id6822863108"
-        },
-        {
           name: "Website",
           url: "https://autopool.store"
         }
@@ -340,10 +336,6 @@ const bigProjects = {
       ],
       footerLink: [
         {
-          name: "App Store",
-          url: "https://apps.apple.com/app/id6823989227"
-        },
-        {
           name: "Website",
           url: "https://spotpricewatch.netlify.app"
         }
@@ -362,10 +354,6 @@ const bigProjects = {
         "Energy-Charts API"
       ],
       footerLink: [
-        {
-          name: "App Store",
-          url: "https://apps.apple.com/app/id6825476595"
-        },
         {
           name: "Website",
           url: "https://spotpricewatch.netlify.app/strompreis/"
