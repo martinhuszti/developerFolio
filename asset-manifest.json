@@ -1,0 +1,39 @@
+{
+  "files": {
+    "main.css": "/static/css/main.c007a083.css",
+    "main.js": "/static/js/main.af86addb.js",
+    "static/css/64.8402228b.chunk.css": "/static/css/64.8402228b.chunk.css",
+    "static/js/64.1692348f.chunk.js": "/static/js/64.1692348f.chunk.js",
+    "static/css/769.25239b3a.chunk.css": "/static/css/769.25239b3a.chunk.css",
+    "static/js/769.bda0d7b7.chunk.js": "/static/js/769.bda0d7b7.chunk.js",
+    "static/media/Montserrat-Regular.ttf": "/static/media/Montserrat-Regular.3cd786652b8a2e9d41f2.ttf",
+    "static/media/raspberry.png": "/static/media/raspberry.62c1f75f28ae7018a139.png",
+    "static/media/Agustina.woff": "/static/media/Agustina.eb0c59dda4cc308cba96.woff",
+    "static/media/develops.png": "/static/media/develops.34e9c7c0f89ef049372d.png",
+    "static/media/kth.png": "/static/media/kth.f25f6fefbccf04e11c46.png",
+    "static/media/comptia.png": "/static/media/comptia.e74ec55596d8213e225c.png",
+    "static/media/bme.jpeg": "/static/media/bme.6614d091ed1d7d9c58ee.jpeg",
+    "static/media/istqb.png": "/static/media/istqb.53a0acb4bbe4072baaa8.png",
+    "static/media/ohhi.png": "/static/media/ohhi.a2622ac15e819fb7573e.png",
+    "static/media/vodafone.png": "/static/media/vodafone.85892bb190791f3ce1f2.png",
+    "static/media/strompreis.png": "/static/media/strompreis.b2dc0686d127fbe9ddca.png",
+    "static/media/autopool.png": "/static/media/autopool.7a499a5b0eb74d760c33.png",
+    "static/media/lightport.png": "/static/media/lightport.9a4dc8d476eb6fd9dc29.png",
+    "static/media/unitrento.webp": "/static/media/unitrento.9ba83026e84ffe54df3c.webp",
+    "static/media/nke.jpeg": "/static/media/nke.a606e216bcdfeac2a23f.jpeg",
+    "static/media/spot-price.png": "/static/media/spot-price.a1976f3ba631a4a8911f.png",
+    "static/media/skill.svg": "/static/media/skill.35a147662ab0a1d15e579690446e0258.svg",
+    "index.html": "/index.html",
+    "static/media/talksCardBack.svg": "/static/media/talksCardBack.73ed1545d58273ba64b0.svg",
+    "main.c007a083.css.map": "/static/css/main.c007a083.css.map",
+    "main.af86addb.js.map": "/static/js/main.af86addb.js.map",
+    "64.8402228b.chunk.css.map": "/static/css/64.8402228b.chunk.css.map",
+    "64.1692348f.chunk.js.map": "/static/js/64.1692348f.chunk.js.map",
+    "769.25239b3a.chunk.css.map": "/static/css/769.25239b3a.chunk.css.map",
+    "769.bda0d7b7.chunk.js.map": "/static/js/769.bda0d7b7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c007a083.css",
+    "static/js/main.af86addb.js"
+  ]
+}
